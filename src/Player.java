@@ -1,4 +1,4 @@
-package futsal;
+
 
 // n - name, num - jersey number, g - goals, r - rating, inj - injured, cnt - total players
 public class Player {

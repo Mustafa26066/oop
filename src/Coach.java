@@ -1,4 +1,4 @@
-package futsal;
+
 
 // n - name, exp - experience years, w - wins, s - salary
 public class Coach {

@@ -1,4 +1,4 @@
-package futsal;
+
 
 import java.util.Scanner;
 

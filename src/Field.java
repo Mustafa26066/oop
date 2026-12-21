@@ -1,4 +1,4 @@
-package futsal;
+
 
 // n - arena name, cap - capacity, pr - rent price, free - is free
 public class Field {
